@@ -4,7 +4,7 @@
 
 # Projects
 * Want to know who I am? Here's my [portfolio](https://kharon-portfolio.vercel.app).
-* I've always liked to browse, reading on interesting stuff with no way of saving them. I made a [website](https://stuff.tuffest.workers.dev) so I can. The stuff I save are planets on a holotable (Star Wars reference!), made with Three.js. I also made a personal browser extension to easily add websites on the go.
+* I've always liked to browse the internet, then forgetting about them in the future. I made a [website](https://stuff.tuffest.workers.dev) so I can look back at all the stuff i've seen. They're visualized as planets on a holotable (Star Wars reference!), made with *Three.js*. I also made a personal browser extension to easily add websites on the go, with *Javascript*.
 
 # Github Stats
 [![GitHub Streak](https://streak-stats.demolab.com/?user=tufferson67&theme=dark)](https://git.io/streak-stats)
